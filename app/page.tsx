@@ -16,10 +16,10 @@ const Press_Font = Press_Start_2P({
 
 export default function Home() {
   return (
-    <div className="w-screen h-full">
+    <div className="w-auto h-full">
       <section>
        <div className="flex flex-col items-center justify-center h-[40vh] w-full">
-         <h1 className={`${Press_Font.className} text-emerald-300 font-bold md:text-4xl animate-pulse `}>NEERAJ KOMATISHETTI</h1>
+         <h1 className={`${Press_Font.className} name-header font-bold md:text-4xl animate-pulse `}>NEERAJ KOMATISHETTI</h1>
          <br></br>
          <p className={`${bungeeFont.className} text-2xl `} >Lets Build Together!</p>
        </div>

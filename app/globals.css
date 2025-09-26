@@ -241,6 +241,8 @@ body {
     @apply bg-background text-foreground;
   }
 
+  
+
 }
 
 @layer utilities {
@@ -267,5 +269,47 @@ body {
 
   }
 
+  .name-header {
+    background: linear-gradient(
+        to right,
+        #7953cd 20%,
+        #25a063 30%,
+        #0190cd 70%,
+        #764ada 80%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 500% auto;
+    animation: textShine 5s ease-in-out infinite alternate;
+}
 
+
+}
+
+
+
+@theme inline {
+  --animate-aurora: aurora 60s linear infinite;
+  @keyframes aurora {
+    from {
+      background-position:
+        50% 50%,
+        50% 50%;
+    }
+    to {
+      background-position:
+        350% 50%,
+        350% 50%;
+    }
+  }
+
+  @keyframes textShine {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
 }

@@ -4,7 +4,7 @@ import React from "react";
 
 export const Navbar = () =>{
     return (
-    <nav className="sticky  bg-blend-color text-secondary md:top-0 w-full h-20 z-50">
+    <nav className="sticky top-0 bg-blend-color text-secondary w-full h-20 z-50">
         <div className=" flex h-full w-full justify-center  md:justify-between">
             <div className="hidden md:flex items-center pl-5 text-white">
                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">

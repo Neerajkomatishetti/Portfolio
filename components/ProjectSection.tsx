@@ -1,5 +1,6 @@
 import { bungeeFont } from "@/app/page"
 import { ProjectCard } from "./ProjectCard"
+import { ThreeDCard } from "./3dCard"
 
 
 const Projects = [{
@@ -30,18 +31,17 @@ const Projects = [{
 ]
 
 export const ProjectSection = () => {
-    return <>
-           <div className='w-auto flex  flex-col justify-center items-center'>
-              <h2 className={` ${bungeeFont.className}`}>Projects</h2>
-              <br />
-              <div id="Projects" className='flex w-[70vw] justify-center h-fit flex-wrap'>
-                {Projects.map((Project) => {
-    
-                  return<div className='flex w-70 card-hover h-auto max-h-80 m-3 mb-8'  key={Project.title}>
-                      <ProjectCard {...Project}/>
-                    </div> 
-                })}
-              </div> 
-           </div>
-    </>
-}
+  return (
+    <div className="w-full max-w-6xl mx-auto flex flex-col justify-center items-center">
+      <h2 className={`${bungeeFont.className}`}>Projects</h2>
+      <div
+        id="Projects"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 w-[65vw]"
+      >
+        {Projects.map((Project) => (
+          <ThreeDCard {...Project} key={Project.title} />
+        ))}
+      </div>
+    </div>
+  );
+};

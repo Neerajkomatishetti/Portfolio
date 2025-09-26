@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import { ThemeProvider } from "@/components/theme-provider"
+import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
+
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -15,17 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body>
-        <video
-  autoPlay
-  loop
-  muted
-  playsInline
-  className="fixed top-0 left-0 w-full h-full object-cover -z-10"
->
-  <source src="/0_Space_Planets_1080x1080.mp4" type="video/webm" />
-  Your browser does not support the video tag.
-</video>
+      <body className="relative">
         <ThemeProvider
             attribute="class"
             defaultTheme="system"
@@ -33,7 +26,9 @@ export default function RootLayout({
             disableTransitionOnChange
           >
           <Navbar/>
+          <BackgroundBeamsWithCollision>
           {children}
+          </BackgroundBeamsWithCollision>
         </ThemeProvider>
       </body>
     </html>

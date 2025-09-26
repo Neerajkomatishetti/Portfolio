@@ -1,11 +1,3 @@
-import {
-  Card,
-  CardContent,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import Image from "next/image";
 
 type ProjectProps = {
   title: string;
@@ -33,7 +25,7 @@ export const ProjectCard = (Project: ProjectProps) => {
     //   </CardFooter>
     // </Card>
 
-    <div className="max-w-sm bg-white h-fit border border-gray-200 rounded-lg shadow-sm dark:bg-card dark:border-gray-700">
+    <div className="max-w-sm bg-black  h-fit border rounded-lg shadow-sm border-gray-700">
       <a href="#">
         <img
           className="rounded-t-lg"
@@ -43,11 +35,11 @@ export const ProjectCard = (Project: ProjectProps) => {
       </a>
       <div className="p-5">
         <a href="#">
-          <h5 className="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
+          <h5 className="mb-2 text-2xl font-bold tracking-tight text-white">
             {Project.title}
           </h5>
         </a>
-        <p className="mb-3 font-normal text-gray-700 dark:text-gray-400">
+        <p className="mb-3 font-normal text-gray-400">
           {Project.Description}
         </p>
         <a
