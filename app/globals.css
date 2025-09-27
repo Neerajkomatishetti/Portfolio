@@ -284,6 +284,17 @@ body {
     animation: textShine 5s ease-in-out infinite alternate;
 }
 
+.scroll-hidden {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: gray transparent;
+  
+}
+.scroll-hidden::-webkit-scrollbar {
+ /* Chrome, Safari, Opera */
+  scrollbar-width: thin;
+  
+}
+
 
 }
 

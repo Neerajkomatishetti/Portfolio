@@ -13,18 +13,18 @@ type ProjectProps = {
 
 export function ThreeDCard(Project: ProjectProps) {
   return (
-    <CardContainer className="mx-4 w-[70vw]">
+    <CardContainer className="mx-4">
       <CardBody className="bg-gray-50 relative dark:hover:shadow-2xl dark:hover:shadow-emerald-500/[0.1] dark:bg-black dark:border-white/[0.2] border-black/[0.1] w-fit md:max-w-[20vw] sm:w-[30rem] h-fit rounded-xl p-6 border  ">
         <CardItem
           translateZ="50"
-          className="text-xl font-bold text-neutral-600 dark:text-white"
+          className="text-xl font-bold block h-10 text-neutral-600 dark:text-white"
         >
         {Project.title}
         </CardItem>
         <CardItem
           as="p"
           translateZ="60"
-          className="text-neutral-500 text-sm max-w-sm mt-2 dark:text-neutral-300"
+          className="text-neutral-500 h-10 max-h-10 overflow-y-scroll pr-2 scroll-hidden text-sm max-w-sm mt-2 dark:text-neutral-300"
         >
           {Project.Description}
         </CardItem>

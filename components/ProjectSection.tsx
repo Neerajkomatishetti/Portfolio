@@ -1,5 +1,5 @@
 import { bungeeFont } from "@/app/page"
-import { ProjectCard } from "./ProjectCard"
+// import { ProjectCard } from "./ProjectCard"
 import { ThreeDCard } from "./3dCard"
 
 
@@ -27,6 +27,12 @@ const Projects = [{
   link: "https://pypi.org/project/neecli/",
   github: "https://github.com/Neerajkomatishetti/NeeCLI",
   img: "/Neecli.png"
+},{
+  title: "Financial adviser Agent ",
+  Description: "A n8n agent that sends financial suggestions with Interesting stories on email ",
+  link: "",
+  github: "",
+  img: "/n8n.png"
 }
 ]
 
@@ -36,7 +42,7 @@ export const ProjectSection = () => {
       <h2 className={`${bungeeFont.className}`}>Projects</h2>
       <div
         id="Projects"
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 w-[65vw]"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 w-[80vw] md:w-[65vw]"
       >
         {Projects.map((Project) => (
           <ThreeDCard {...Project} key={Project.title} />
