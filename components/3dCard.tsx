@@ -2,6 +2,7 @@
 
 import React from "react";
 import { CardBody, CardContainer, CardItem } from "@/components/ui/3d-card";
+import Image from "next/image";
 
 type ProjectProps = {
   title: string;
@@ -29,7 +30,9 @@ export function ThreeDCard(Project: ProjectProps) {
           {Project.Description}
         </CardItem>
         <CardItem translateZ="100" className="w-full mt-4">
-          <img
+          <Image
+            width={1000}
+            height={1000}
             src={Project.img}
             className="h-60 w-full object-cover rounded-xl group-hover/card:shadow-xl"
             alt="thumbnail"

@@ -3,18 +3,19 @@ import { bungeeFont } from "@/app/page"
 import { ThreeDCard } from "./3dCard"
 
 
-const Projects = [{
-  title: "Medium Clone",
-  Description: "A FullStack Medium Clone built with React, Hono, Cloudflare and PostgresSQL ",
-  link: "https://medium-9c8n.vercel.app/",
-  github: "https://github.com/Neerajkomatishetti/Medium",
-  img: "/Screenshot 2025-09-16 132603.png"
-},{
+const Projects = [
+  {
+    title: "DonateOS",
+    Description: "A FullStack Donation Registraton Platfomr built with NEXTjs, Hono, Cloudflare and PostgresSQL ",
+    link: "https://donate-seas-git-auth-komatishetti-neerajs-projects.vercel.app/",
+    github: "https://github.com/Neerajkomatishetti/Donate-Seas",
+    img: "/Screenshot 2025-10-22 104250.png"
+  },{
   title: "Todo",
   Description: "A FullStack Todo App built with React, Express, Nodejs and MongoDb",
   link: "https://full-stack-todo-jet-seven.vercel.app/",
   github: "https://github.com/Neerajkomatishetti/paytm-clone",
-  img: "Todo.png"
+  img: "/Todo.png"
 },{
   title: "Paytm",
   Description: "A FullStack Paytm Clone built with React, Express and MongoDb ",
