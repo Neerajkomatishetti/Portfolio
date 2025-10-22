@@ -1,41 +1,48 @@
-import { bungeeFont } from "@/app/page"
+import { bungeeFont } from "@/app/page";
 // import { ProjectCard } from "./ProjectCard"
-import { ThreeDCard } from "./3dCard"
-
+import { ThreeDCard } from "./3dCard";
 
 const Projects = [
   {
     title: "DonateOS",
-    Description: "A FullStack Donation Registraton Platfomr built with NEXTjs, Hono, Cloudflare and PostgresSQL ",
-    link: "https://donate-seas-git-auth-komatishetti-neerajs-projects.vercel.app/",
+    Description:
+      "A FullStack Donation Registraton Platfomr built with NEXTjs, Hono, Cloudflare and PostgresSQL ",
+    link: "https://donate-seas.vercel.app/",
     github: "https://github.com/Neerajkomatishetti/Donate-Seas",
-    img: "/Screenshot 2025-10-22 104250.png"
-  },{
-  title: "Todo",
-  Description: "A FullStack Todo App built with React, Express, Nodejs and MongoDb",
-  link: "https://full-stack-todo-jet-seven.vercel.app/",
-  github: "https://github.com/Neerajkomatishetti/paytm-clone",
-  img: "/Todo.png"
-},{
-  title: "Paytm",
-  Description: "A FullStack Paytm Clone built with React, Express and MongoDb ",
-  link: "https://paytm-clone-h5wv.onrender.com",
-  github: "https://github.com/Neerajkomatishetti/Full-stack-Todo",
-  img: "/Paytm.png"
-},{
-  title: "Neecli",
-  Description: "A Command line Ai Chat interface",
-  link: "https://pypi.org/project/neecli/",
-  github: "https://github.com/Neerajkomatishetti/NeeCLI",
-  img: "/Neecli.png"
-},{
-  title: "Financial adviser Agent ",
-  Description: "A n8n agent that sends financial suggestions with Interesting stories on email ",
-  link: "",
-  github: "",
-  img: "/n8n.png"
-}
-]
+    img: "/Screenshot 2025-10-22 104250.png",
+  },
+  {
+    title: "Todo",
+    Description:
+      "A FullStack Todo App built with React, Express, Nodejs and MongoDb",
+    link: "https://full-stack-todo-jet-seven.vercel.app/",
+    github: "https://github.com/Neerajkomatishetti/paytm-clone",
+    img: "/Todo.png",
+  },
+  {
+    title: "Paytm",
+    Description:
+      "A FullStack Paytm Clone built with React, Express and MongoDb ",
+    link: "https://paytm-clone-h5wv.onrender.com",
+    github: "https://github.com/Neerajkomatishetti/Full-stack-Todo",
+    img: "/Paytm.png",
+  },
+  {
+    title: "Neecli",
+    Description: "A Command line Ai Chat interface",
+    link: "https://pypi.org/project/neecli/",
+    github: "https://github.com/Neerajkomatishetti/NeeCLI",
+    img: "/Neecli.png",
+  },
+  {
+    title: "Financial adviser Agent ",
+    Description:
+      "A n8n agent that sends financial suggestions with Interesting stories on email ",
+    link: "",
+    github: "",
+    img: "/n8n.png",
+  },
+];
 
 export const ProjectSection = () => {
   return (
