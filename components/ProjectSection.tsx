@@ -1,4 +1,4 @@
-import { bungeeFont } from "@/app/page";
+
 // import { ProjectCard } from "./ProjectCard"
 import { ThreeDCard } from "./3dCard";
 
@@ -10,6 +10,14 @@ const Projects = [
     link: "https://donate-seas.vercel.app/",
     github: "https://github.com/Neerajkomatishetti/Donate-Seas",
     img: "/Screenshot 2025-10-22 104250.png",
+  },
+  {
+    title: "Medium",
+    Description:
+      "A FullStack Medium App built with React, Tailwind, Hono and PostgresSQL",
+    link: "https://medium-9c8n.vercel.app/",
+    github: "https://github.com/Neerajkomatishetti/Medium",
+    img: "/Screenshot 2025-09-16 132603.png",
   },
   {
     title: "Todo",
@@ -46,16 +54,18 @@ const Projects = [
 
 export const ProjectSection = () => {
   return (
-    <div className="w-full max-w-6xl mx-auto flex flex-col justify-center items-center">
-      <h2 className={`${bungeeFont.className}`}>Projects</h2>
-      <div
-        id="Projects"
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 w-[80vw] md:w-[65vw]"
-      >
-        {Projects.map((Project) => (
-          <ThreeDCard {...Project} key={Project.title} />
-        ))}
+    <section>
+      <div className="w-full max-w-6xl mx-auto flex flex-col justify-center items-center">
+        <h2 className="font-mono text-lg font-bold">Projects</h2>
+        <div
+          id="Projects"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 w-[80vw] md:w-[65vw]"
+        >
+          {Projects.map((Project) => (
+            <ThreeDCard {...Project} key={Project.title} />
+          ))}
+        </div>
       </div>
-    </div>
+    </section>
   );
 };

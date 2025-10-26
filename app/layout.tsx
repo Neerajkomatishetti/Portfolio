@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
+// import Navbar from "@/components/Navbar";
 import { ThemeProvider } from "@/components/theme-provider"
-import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
+// import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
+
 
 
 
 export const metadata: Metadata = {
   title: "Neeraj Komatishetti",
-  description: "Neeraj's Porfolio"
+  description: "This is Portfolio website for the developer Neeraj Komatishetti"
 };
 
 export default function RootLayout({
@@ -25,10 +26,10 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
-          <Navbar/>
-          <BackgroundBeamsWithCollision>
+          {/* <Navbar/> */}
+          {/* <BackgroundBeamsWithCollision> */}
           {children}
-          </BackgroundBeamsWithCollision>
+          {/* </BackgroundBeamsWithCollision> */}
         </ThemeProvider>
       </body>
     </html>

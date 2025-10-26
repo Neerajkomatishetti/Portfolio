@@ -241,7 +241,9 @@ body {
     @apply bg-background text-foreground;
   }
 
-  
+  a.btn {
+    @apply border-border text-primary mx-2 bg-secondary rounded-full shadow inset-2 p-1 relative px-2 transition-all hover:-top-[2px] ease-in-out delay-50
+  }
 
 }
 
@@ -255,19 +257,6 @@ body {
      box-shadow: 0 4px 8px 0 rgba(71, 70, 70, 0.2), 0 6px 20px 0 rgba(128, 126, 126, 0.19);
   }
 
-  .nav-bar-menu > * {
-    display: flex;
-    align-items: center;
-    border-width: 2px;
-    padding-inline: calc(var(--spacing) * 4);
-    height: 65%;
-    min-width: 20px;
-    border-color: white;
-    border-radius: 20px;
-    margin-inline: calc(var(--spacing) * 3);
-    background-color: rgba(0, 0, 0, 0.561);
-
-  }
 
   .name-header {
     background: linear-gradient(
@@ -324,3 +313,35 @@ body {
     }
 }
 }
+#main {
+  background-image: url(/grunge-black-concrete-textured-background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#cont-graph {
+  transform-origin: top left 60px;
+  transition: transform 1s ease-in-out;
+}
+
+#cont-graph:hover {
+  transform:translateZ(50%)
+}
+
+.react-activity-calender__scroll-container {
+  direction: rtl;
+}
+
+.jumpable {
+  transition:all 500ms ease-in-out ;
+}
+.jumpable > * {
+  transition: all 400ms ease-in-out;
+  position: relative;
+}
+
+.jumpable > * :hover {
+  top: -3px;
+}
+

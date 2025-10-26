@@ -5,21 +5,21 @@ import { Badge } from "@/components/ui/badge";
 export function SkillBadges() {
   return (
     <div className="flex flex-col my-5 items-center gap-2">
-      <div className="flex w-full justify-center flex-wrap mx-4 gap-4">
-        <Badge>Typescript</Badge> <Badge variant="secondary">JavaScript</Badge>{" "}
-        <Badge variant="destructive">Python</Badge> <Badge>Postgres</Badge>{" "}
-        <Badge variant="secondary">CLoudflare</Badge>{" "}
-        <Badge variant="destructive">Express</Badge> <Badge>React.js</Badge>{" "}
-        <Badge variant="secondary">Nextjs</Badge>{" "}
+      <div className="flex w-full justify-center jumpable flex-wrap mx-4 gap-4 ">
+        <Badge>Typescript</Badge> <Badge variant="secondary">JavaScript</Badge>
+        <Badge variant="destructive">Python</Badge> <Badge>Postgres</Badge>
+        <Badge variant="secondary">CLoudflare</Badge>
+        <Badge variant="destructive">Express</Badge> <Badge>React.js</Badge>
+        <Badge variant="secondary">Nextjs</Badge>
         <Badge
           variant="destructive"
           className="bg-blue-500 text-white dark:bg-blue-600"
         >
           Hono
-        </Badge>{" "}
+        </Badge>
         <Badge>Prisma</Badge>
       </div>
-      <div className="flex w-full justify-center flex-wrap mx-4 gap-4">
+      <div className="flex w-full justify-center jumpable flex-wrap mx-4 gap-4">
         <Badge
           variant="secondary"
           className="bg-blue-500 text-white dark:bg-blue-600"
