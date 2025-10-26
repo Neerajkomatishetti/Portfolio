@@ -22,7 +22,7 @@ export default function RootLayout({
       <body className="relative">
         <ThemeProvider
             attribute="class"
-            defaultTheme="system"
+            defaultTheme="dark"
             enableSystem
             disableTransitionOnChange
           >
